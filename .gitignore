@@ -1,0 +1,36 @@
+build/
+**/build/
+dist/
+**/dist/
+
+# Python caches and virtual envs
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Runtime and local data
+*.log
+logs/
+*.sqlite3
+db.sqlite3
+
+# Django collected static files
+staticfiles/
+
+# Archives and binaries
+*.7z
+*.zip
+*.exe
+*.uf2
+*.bin
+
+# Secrets
+*.json
+!*app_config.json
+
+# Keep VS Code workspace settings
+!.vscode/
+!.vscode/*

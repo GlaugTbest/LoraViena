@@ -1,0 +1,7 @@
+# Aguas Viena - IoT Dashboard
+
+django>=5.1,<6.0
+whitenoise>=6.7
+gunicorn>=23.0
+firebase-admin>=6.5
+pyserial>=3.5
